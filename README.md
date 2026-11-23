@@ -17,7 +17,7 @@ Il permet aux utilisateurs de concevoir des notes de calcul professionnelles, sa
 ---
 
 ## 📦 Installation
- - [https://ourea-structure.fr/telechargement](https://ourea-structure.fr/telechargement)
+ - [téléchargement]([https://ourea-structure.fr/telechargement](https://github.com/AnthonyPrst/OUREA-NoCode_Releases/releases))
 
 ## 💻 Utilisation
 - Démarrez l'interface
